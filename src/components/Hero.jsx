@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { destinations, packageLinks } from '../data/content';
 
 const slides = [
-  { img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800&q=80', eyebrow: 'indian Holidays', title: 'Escape To Tropical Paradise', text: 'Bali, Maldives, Thailand and more with handpicked hotels and hassle-free planning.', to: '#packages' },
+  { img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800&q=80', eyebrow: 'international Holidays', title: 'Escape To Tropical Paradise', text: 'Bali, Maldives, Thailand and more with handpicked hotels and hassle-free planning.', to: '#packages' },
   { img: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&q=80', eyebrow: 'Domestic Getaways', title: 'Discover Incredible India', text: 'Kashmir, Kerala, Rajasthan, Ladakh: unforgettable journeys closer to home.', to: '#packages' },
   { img: 'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=1800&q=80', eyebrow: 'Honeymoon Specials', title: 'Romantic Trips For Two', text: 'Private villas, candle light dinners and moments you will cherish forever.', to: '#packages' },
 ];
