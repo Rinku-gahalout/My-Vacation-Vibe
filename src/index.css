@@ -24,7 +24,7 @@ img { max-width: 100%; }
 .text-muted { color: var(--muted) !important; }
 .bg-sand { background: var(--sand); }
 .py-section { padding: 90px 0; }
-.pt-hero { padding-top: 150px; }
+.pt-hero { padding-top: 80px; }
 
 /* Buttons */
 .btn { border-radius: 50px; font-weight: 600; padding: 10px 26px; transition: all .3s; }

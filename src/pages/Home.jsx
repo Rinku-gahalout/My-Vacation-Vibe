@@ -1,4 +1,5 @@
 import Hero from '../components/Hero';
+import NewYearDeals from '../components/NewYearDeals';
 import CategoryStrip from '../components/CategoryStrip';
 import DestinationsSection from '../components/DestinationsSection';
 import FeaturedTours from '../components/FeaturedTours';
@@ -15,6 +16,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <NewYearDeals />
       <CategoryStrip />
       <DestinationsSection />
       <FeaturedTours />
